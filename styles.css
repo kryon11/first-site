@@ -1,0 +1,52 @@
+table {
+    border-collapse: collapse;
+    margin-left: 20px;
+}
+
+th, td {
+    border: 1px solid red; /* Граница таблицы*/
+    padding: 8px;            /*Внетренние отступы*/
+}
+
+table td:nth-child(2),
+table td:nth-child(3) {
+    text-align: center;        /* по центру во 2 и 3 колонках*/
+}
+
+.ystal th, 
+.ystal td{
+    border: 1px solid #000; /*граница таблицы*/
+    padding: 8px;               /*Внетренние отступы*/
+}
+
+.bob th,
+.bob td{
+    border: 5px solid darkblue;
+    padding: 4px;
+    background-color: blueviolet;
+
+
+}
+
+.bana {
+    background-color: rgb(158, 189, 108);
+}
+.pon {
+    background-color: aquamarine;
+}
+
+.bin {
+    background-color: gold;
+}
+
+.fish {
+    background-color: firebrick;
+}
+
+.gon {
+    background-color: rebeccapurple;
+}
+
+.flip_vert {
+    transform: scaleY(-1);
+}
